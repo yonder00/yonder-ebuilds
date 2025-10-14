@@ -5,6 +5,8 @@ EAPI=8
 
 inherit kernel-2
 
+ETYPE="sources"
+
 DESCRIPTION="Raspberry Pi Linux kernel sources"
 HOMEPAGE="https://github.com/raspberrypi/linux"
 
