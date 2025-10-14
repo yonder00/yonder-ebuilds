@@ -7,10 +7,9 @@ inherit kernel-2
 
 ETYPE="sources"
 
-DESCRIPTION="Raspberry Pi Linux kernel sources"
+DESCRIPTION="Raspberry Pi Linux kernel sources (vanilla, no patches)"
 HOMEPAGE="https://github.com/raspberrypi/linux"
 
-# Extract the tag date from PV (e.g. 6.12.47_p20250916 → 20250916)
 MY_TAG="${PV##*_p}"
 MY_TAG="stable_${MY_TAG}"
 
@@ -25,8 +24,11 @@ K_NOUSENAME=1
 K_NOSETEXTRAVERSION=1
 K_PREPATCHED=1
 
-# The workdir folder matches how GitHub names extracted directories
 S="${WORKDIR}/linux-${MY_TAG}"
+
+src_unpack() {
+    default
+}
 
 pkg_postinst() {
     kernel-2_pkg_postinst
