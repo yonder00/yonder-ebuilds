@@ -8,7 +8,7 @@ inherit kernel-2
 DESCRIPTION="Raspberry Pi Linux kernel sources"
 HOMEPAGE="https://github.com/raspberrypi/linux"
 
-# Extract the tag date from PV (e.g. 6.12.0_p20250916 → 20250916)
+# Extract the tag date from PV (e.g. 6.12.47_p20250916 → 20250916)
 MY_TAG="${PV##*_p}"
 MY_TAG="stable_${MY_TAG}"
 
